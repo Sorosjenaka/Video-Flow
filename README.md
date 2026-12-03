@@ -67,6 +67,7 @@ Cukup buka file yang dibutuhkan, ganti `[EP_ID]` dan `[TOPIK]`, lalu tempel ke c
 | **Tahap 2** | [`prompts/02_GOOGLE_FLOW_2K_GENERATION_QC.md`](prompts/02_GOOGLE_FLOW_2K_GENERATION_QC.md) | Generate `56` plate Native `2K` (`2752×1536`) + Thumbnail di Google Flow + Parallel Pixel QC |
 | **Tahap 3** | [`prompts/03_PRODUCTION_16x9_AND_4SHORTS_V2.md`](prompts/03_PRODUCTION_16x9_AND_4SHORTS_V2.md) | Produksi Final `1× 16:9` (`CRF 22`, ZERO burned-in subs, 7 Editorial Captions, 5 Silence Drops, Post-AAC `TP <= -1.2 dBFS`) + `4× 9:16` Shorts V2 (`Anton+ArchivoBlack`, ZERO `PART X/4` badge, Obsidian End-Cards) + Zero-Defect QA |
 | **Tahap 4** | [`prompts/04_QUICK_FIX_AND_REVISION.md`](prompts/04_QUICK_FIX_AND_REVISION.md) | Perbaikan cepat ukuran file, True Peak audio, atau repair 1–3 shot Flow |
+| **Kunci Agent Lain!** | [`prompts/05_DISCIPLINE_AGENT_CUKI_FIX_EP04.md`](prompts/05_DISCIPLINE_AGENT_CUKI_FIX_EP04.md) | **Prompt Tegas Anti-Ngarang** untuk memaksa AI agent lain meniru 100% EP01–EP03 (Thumbnail + 16:9 + 4 Shorts) |
 
 ---
 
@@ -75,13 +76,15 @@ Cukup buka file yang dibutuhkan, ganti `[EP_ID]` dan `[TOPIK]`, lalu tempel ke c
 ```text
 Video-Flow/
 ├── README.md                        # Panduan + Super-Prompt 1-Copas laptop baru
+├── HOW_TO_WORK_EP04_PLUS.md         # SOP Wajib 9 Langkah Berurutan (Anti-Improvisasi!)
 ├── TOOLS_AND_GITHUB_DEPS.md         # Daftar lengkap semua GitHub repo, CLI, MCP & plugin
 ├── install_on_new_laptop.ps1        # Installer 1-klik (Skills/Rules/Agents + opsi -InstallCoreTools)
-├── prompts/                         # Semua prompt siap copas per tahap
+├── golden-references/               # 7 gambar bukti visual EP01-EP03 (WAJIB dibuka agent via read_file!)
+├── prompts/                         # Semua prompt siap copas (termasuk Prompt 05 Anti-Ngarang)
 ├── skills/                          # Skill permanen (b4pp-flow-stickman-studio V4, dll.)
-├── rules/                           # Aturan keras 2K Google Flow & Parallel QC
+├── rules/                           # b4pp-ironclad-clone-law.md (12 Larangan Keras) + 2K Flow + QC
 ├── agents/                          # Definisi subagent flow-pixel-review & flow-shot-brief
 ├── style-bible/                     # 3 dokumen Style Bible B4++ terkunci
-├── pipeline-templates/              # Skrip Python & Tone.js bebas-secret + font OFL + .env.example
-└── examples/                        # Blueprint & QA referensi dari EP01, EP02, dan EP03
+├── pipeline-templates/              # Skrip Python & Tone.js bebas-secret + make_thumbnail_b4pp_template.py + font OFL
+└── examples/                        # Blueprint & QA referensi lengkap dari EP01, EP02, dan EP03
 ```

@@ -59,6 +59,16 @@ Setiap prompt shot Google Flow WAJIB mengunci ciri berikut agar 0% *style drift*
 3. **Hard Reject & Repair** bila ada: warna kulit peach, lengan baju kain, >2 lengan / tangan ekstra, telinga/hidung manusia, prop melayang, atau teks gibberish.
 4. Verifikasi seluruh `56/56` file `shots/S001.jpg`–`S056.jpg` memiliki lebar `>= 2500 px`, `0` duplikat, `0` missing, lalu catat di `log_<ep>.csv` dan `QA_<ep>.md`.
 
+### C. Hukum Besi Thumbnail Resmi (`make_thumbnail_b4pp_template.py` — DILARANG AI Menulis Teks!)
+- **DILARANG KERAS** membiarkan Google Flow / AI image generator menggambar teks di thumbnail atau berimprovisasi gaya sendiri!
+- Selalu generate base plate `T1_<ep>_RAW_2K.jpg` **TANPA TEKS** dengan **ruang gelap kosong (`negative space`) di 40% kiri atas** dan hero `B4++` besar di **55–60% kanan**.
+- Lalu jalankan **`pipeline-templates/make_thumbnail_b4pp_template.py`** untuk menghasilkan BOTH `T1_<ep>_B_CLEAN_NOTEXT.png` (A/B clean) DAN `T1_<ep>_FINAL.png` (`2×` supersampled `Anton` putih + emas/merah + hairline emas `3px` + metadata bersih — 100% identik `golden-references/01..03_THUMB_*.jpg`!).
+- Wajib buka `T1_<ep>_FINAL.png` dan bandingkan berdampingan dengan `golden-references/01..03_THUMB_*.jpg` sebelum lanjut!
+
+### D. Aturan Anti-Improvisasi Skrip (`b4pp-ironclad-clone-law.md`)
+- **DILARANG** menulis skrip render sendiri dari nol (`ffmpeg zoompan`, MoviePy, ASS/SRT subtitle CapCut). WAJIB salin & parameterisasi skrip teruji dari `pipeline-templates/`.
+- Sebelum mulai bekerja pada episode baru, WAJIB buka seluruh 7 gambar di `golden-references/` pakai `read_file` dan ikuti urutan 9 langkah di `HOW_TO_WORK_EP04_PLUS.md`.
+
 ---
 
 ## Tahap 3 — Produksi Audio-Visual Final (`16:9` Master + `4× 9:16` Shorts V2)
