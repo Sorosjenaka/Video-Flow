@@ -1,0 +1,37 @@
+# EP_REBRAND03 — YouTube Packaging & SEO Metadata (US Market)
+
+## 5 High-CTR US Titles (Synced with `NO BULLETS` Thumbnail)
+1. **PRIMARY WINNER (49 chars)**: `How a Fake Cop Stole 300 Million Yen in 3 Minutes`
+2. **A/B TEST #1 (47 chars)**: `The Fake Cop Who Stole $7 Million Without a Gun`
+3. **A/B TEST #2 (48 chars)**: `170,000 Police Couldn't Catch This 3-Minute Heist`
+4. **A/B TEST #3 (49 chars)**: `How One Road Flare Pulled Off Tokyo's Cleanest Heist`
+5. **A/B TEST #4 (50 chars)**: `The 3-Minute Heist That Pushed Japan to Direct Deposit`
+
+## Thumbnail Strategy (CTR Pair)
+- **Primary (`T1_EP03_FINAL.png`)**: Rainy 1968 Tokyo neo-noir street beside the wet gray prison wall; `B4++` fake motorcycle officer (white helmet, dark sunglasses, rain-slicked coat, thin pure-black stick arms & pure-white cartoon gloves) igniting a bright red smoke flare beneath a dark 1968 Nissan Cedric sedan while 4 panicked bank employees flee down the wet street behind him; upper-left dark rainy negative space displays crisp bold editorial stamp: **`NO BULLETS`** + **`3 MINUTES`** + `TOKYO · 1968` (zero AI-slop glow/pills).
+- **A/B Test Clean Variant (`T1_EP03_B_CLEAN_NOTEXT.png`)**: Exact same 2K art with zero text overlay for YouTube Thumbnail Test & Compare.
+
+## YouTube Description (Clean, Chaptered, Zero AI Slop, Zero Em-Dashes)
+On a rainy morning on December 10, 1968, a lone man disguised as a Tokyo motorcycle police officer pulled over a bank car carrying 294,307,500 yen (worth over $7 million today) in Toshiba factory holiday bonuses.
+
+Using a threat letter sent four days earlier, a stolen motorcycle painted white, and an ordinary red highway smoke flare, he emptied the car in roughly three minutes without firing a single shot.
+
+Japan launched the largest manhunt in its history: over 170,000 officers, 110,000 suspects, 120 pieces of abandoned evidence, and roughly 900 million yen spent investigating before the seven-year statute of limitations ran out on December 10, 1975.
+
+Chapters:
+0:00 Three Minutes in the Rain
+0:46 The Unmarked Car & The December 6 Letter
+2:18 The Fake Cop & The Smoke Flare Trap
+4:18 120 Clues & The 2,000 Tracked Bills
+6:08 The Flawed Sketch & The 7-Year Countdown
+7:50 Why Nobody Hated Him & How It Changed Japan
+
+Primary Sources:
+- Tokyo Metropolitan Police Department archival case records (San-oku-en Jiken, 1968-1975)
+- Historical Japanese press and financial archives
+
+## Pinned Comment (High-Engagement Debate Trigger)
+Do you think the fake cop acted completely alone, or did he have an insider inside the bank or police force helping him stay one step ahead for seven years?
+
+## Tags (472 chars <= 500)
+300 million yen robbery,tokyo heist 1968,unsolved heist documentary,fake cop robbery,san oku en jiken,japanese true crime,cleanest heist in history,unsolved mysteries japan,fuchu prison robbery,1968 tokyo documentary,how a fake cop stole 300 million yen,no bullets heist,smoke flare heist,170000 police manhunt,historical crime documentary,social engineering heist,japanese banking history,investigative documentary,true crime no violence,tokyo unsolved mystery

@@ -1,0 +1,7 @@
+# Core Python dependencies for B4++ Google Flow Stickman Studio (CPU-safe Windows/Mac/Linux)
+numpy>=1.26.0
+opencv-python>=4.9.0
+Pillow>=10.3.0
+scipy>=1.12.0
+playwright>=1.45.0
+python-dotenv>=1.0.1

@@ -1,0 +1,38 @@
+# EP_REBRAND02 — YouTube Packaging & SEO Metadata (US Market)
+
+## 5 High-CTR US Titles (Synced with `SOLD FOR £1` Thumbnail)
+1. **PRIMARY WINNER (52 chars)**: `How One Secret Account Destroyed a 233-Year-Old Bank`
+2. **A/B TEST #1 (51 chars)**: `How One 28-Year-Old Bankrupted a 233-Year-Old Bank`
+3. **A/B TEST #2 (55 chars)**: `Account 88888: The £20,000 Mistake That Erased $1.3B`
+4. **A/B TEST #3 (50 chars)**: `They Gave One Guy Both Keys to a 233-Year-Old Bank`
+5. **A/B TEST #4 (44 chars)**: `The 233-Year-Old Royal Bank That Sold for £1`
+
+## Thumbnail Strategy (CTR Pair)
+- **Primary (`T1_EP02_FINAL.png`)**: Sweating `B4++` stickman Nick Leeson in crumpled blue-and-yellow striped SIMEX trading jacket clutching a crumpled red-ink-marked fax sheet inside a dark Singapore night office, glowing red Nikkei plunge chart behind him, ultra-clean bold editorial stamp: **`SOLD FOR £1`** (zero AI-slop glow/pills).
+  - *Why it hits*: Title says **"233-Year-Old Bank"** + Thumbnail says **"SOLD FOR £1"** = instant curiosity gap (`#11 + #15 + #8`).
+- **A/B Test Clean Variant (`T1_EP02_B_CLEAN_NOTEXT.png`)**: Exact same 2K art with zero text overlay for YouTube Thumbnail Test & Compare.
+
+## YouTube Description (Clean, Chaptered, Zero AI Slop, Zero Em-Dashes)
+In February 1995, Barings Bank, Britain's oldest merchant bank founded in 1762 and trusted by Queen Elizabeth II, collapsed in a single weekend and was sold to ING for £1.
+
+The trigger was one 28-year-old trader in Singapore, an internal error account numbered 88888, a pair of scissors and a fax machine, and a boardroom in London that ignored its own audit warning while celebrating fake profits.
+
+This is the documented timeline of how £20,000 grew into £827 million ($1.3 billion) in hidden losses, and why modern banking rules still enforce strict separation between front and back offices.
+
+Chapters:
+0:00 The Note on the Desk
+0:44 The 233-Year-Old Bank & The Fatal Flaw
+2:18 Account 88888 & The Illusion of Genius
+4:08 The Ignored Audit & Scissors Forgery
+5:48 January 17, 1995: The Earthquake Double-Down
+7:30 Sold for £1 & The Quiet Lesson
+
+Primary Sources:
+- Bank of England, Report of the Board of Banking Supervision Inquiry into the Collapse of Barings (1995)
+- Singapore Ministry of Finance Inspectors' Report (1995)
+
+## Pinned Comment (High-Engagement `#15` Debate Trigger)
+Who deserves more blame for the collapse of Barings Bank: the 28-year-old who hid the losses in Account 88888, or the London executives who ignored their own 1994 audit and wired hundreds of millions without checking a single client?
+
+## Tags (468 chars <= 500)
+barings bank collapse,account 88888,nick leeson,barings bank 1995,how barings bank collapsed,sold for 1 pound,rogue trader documentary,financial disaster documentary,finance history,kobe earthquake nikkei crash,simex singapore 1995,corporate failure,banking scandal,wall street history,investigative documentary,true finance story,segregation of duties,queen elizabeth bank,ing barings,why banks fail
