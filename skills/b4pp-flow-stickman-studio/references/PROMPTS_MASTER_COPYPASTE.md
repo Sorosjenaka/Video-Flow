@@ -5,20 +5,24 @@ Seluruh standar di bawah sudah teruji penuh di **EP01 (Hotel New World 1986)**, 
 
 ---
 
-## PROMPT 0 — Setup & Migrasi Laptop Baru (Cukup Sekali Saja!)
+## PROMPT 0 — Setup & Migrasi Laptop Baru (Cukup Copas 1 Kali!)
 
-Jalankan terlebih dahulu `.\install_on_new_laptop.ps1` di folder hasil clone `https://github.com/Sorosjenaka/Video-Flow`, lalu copas prompt ini ke Antigravity / agent di laptop baru agar environment langsung diverifikasi:
+Di laptop baru, cukup tempel prompt ini ke Antigravity / AI Agent — agen akan otomatis membaca repo `https://github.com/Sorosjenaka/Video-Flow` beserta seluruh daftar GitHub & tools di `TOOLS_AND_GITHUB_DEPS.md` lalu memasangnya:
 
 ```text
-Saya baru migrasi dari laptop lama menggunakan repo GitHub `https://github.com/Sorosjenaka/Video-Flow`.
-Tolong bantu cek dan siapkan environment produksi `b4pp-flow-stickman-studio` di laptop Windows ini:
-1. Pastikan skill `b4pp-flow-stickman-studio`, `b4pp-thriller-doc-cinema-production`, `flow-stickman-qc`, dan `2d-longform-viral-camera-pacing-fx` sudah terpasang di `~/.gemini/config/skills/` dan `~/.claude/skills/`.
-2. Pastikan rules (`google-flow-2k-mandatory.md`, `flow-still-parallel-qc.md`) dan subagents (`flow-pixel-review.md`, `flow-shot-brief.md`) sudah aktif.
-3. Cek ketersediaan `python`, `ffmpeg`, `ffprobe`, `node`, `playwright` (Chromium), `opencv-python`, `pillow`, `numpy`, dan `earshot` CLI. Install yang belum ada (CPU-safe, tanpa beban GPU).
-4. Pastikan file `.env.local` untuk `GEMINI_API_KEY` (atau beberapa key rotasi Google AI Studio) sudah siap dan font `Anton.ttf` + `ArchivoBlack.ttf` tersedia.
-5. Laporkan status kesiapan dalam tabel singkat agar saya bisa langsung masuk ke Prompt 1.
-```
+Saya baru migrasi ke laptop baru. Tolong clone dan baca penuh repo GitHub saya ini:
+https://github.com/Sorosjenaka/Video-Flow
 
+Ikuti panduan di `README.md` dan `TOOLS_AND_GITHUB_DEPS.md`:
+1. Jalankan `.\install_on_new_laptop.ps1 -InstallCoreTools` untuk memasang:
+   - Seluruh Skills (`b4pp-flow-stickman-studio`, `b4pp-thriller-doc-cinema-production`, `flow-stickman-qc`, `2d-longform-viral-camera-pacing-fx`), Rules (`google-flow-2k-mandatory.md`, `flow-still-parallel-qc.md`, `character-pose-variety.md`), dan Subagents (`flow-pixel-review.md`, `flow-shot-brief.md`) ke `~/.gemini/config/` & `~/.claude/`.
+   - Core GitHub Tools: `Leonxlnx/earshot`, `JuneYaooo/rea-video`, `gnipbao/moodreel`, `Clipwing/skills`.
+   - Python packages (`pipeline-templates/requirements.txt`) & Playwright Chromium.
+2. Cek & install system CLI yang belum ada (`python`, `ffmpeg`, `ffprobe`, `node`, `uv`, `yt-dlp`) secara CPU-safe di Windows.
+3. Siapkan file `.env.local` dari `pipeline-templates/.env.example` agar saya tinggal isi `GEMINI_API_KEY`, dan pastikan font `Anton.ttf` + `ArchivoBlack.ttf` tersedia.
+4. Tanyakan ke saya apakah perlu sekalian pasang Tier 2/3 tambahan dari `TOOLS_AND_GITHUB_DEPS.md` (`DeusData/codebase-memory-mcp`, `INK-Q/agy-fast`, Storytold Craft Suite, `nexu-io/open-design`, serta repo backup `Sorosjenaka/Motion-Skill` & `Sorosjenaka/Research-and-Story-Telling-`).
+5. Laporkan status semua alat dalam tabel singkat agar saya bisa langsung masuk ke Prompt 1.
+```
 ---
 
 ## PROMPT 1 — Riset Fakta, Naskah 5-Act (`~10 Menit`) + 4 Shorts Bersambung & Prompt Google Flow (`56` Shot)

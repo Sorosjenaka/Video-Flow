@@ -1,6 +1,6 @@
 # Video-Flow — `B4++` Google Flow Stickman Documentary Studio (Migration & Prompt Pack)
 
-Repositori migrasi lengkap untuk memproduksi serial dokumenter investigasi US bergaya **Fern / Lemmino / ColdFusion** dengan karakter **`B4++ Zero-Skin-Tone Expressive Stickman`** dari **Google Flow Native `2K` (`2752×1536`)** — menghasilkan paket **1 Video Utama YouTube 16:9 (`~10 menit`, `CRF 22`, ZERO burned-in subs)** + **4 Video Vertical 9:16 berurutan (`Part 1`–`Part 4 Finale` untuk YouTube Shorts & Facebook Pro Reels)**.
+Repositori migrasi **all-in-one** untuk memproduksi serial dokumenter investigasi US bergaya **Fern / Lemmino / ColdFusion** dengan karakter **`B4++ Zero-Skin-Tone Expressive Stickman`** dari **Google Flow Native `2K` (`2752×1536`)** — menghasilkan paket **1 Video Utama YouTube 16:9 (`~10 menit`, `CRF 22`, ZERO burned-in subs)** + **4 Video Vertical 9:16 berurutan (`Part 1`–`Part 4 Finale` untuk YouTube Shorts & Facebook Pro Reels)**.
 
 Teruji penuh lintas 3 episode produksi nyata:
 - **EP01**: *Hotel New World (Singapore, 1986)*
@@ -9,30 +9,49 @@ Teruji penuh lintas 3 episode produksi nyata:
 
 ---
 
-## Cara Migrasi Cepat ke Laptop Baru (3 Menit!)
+## SUPER-PROMPT MIGRASI 1-COPAS DI LAPTOP BARU
 
-### Langkah 1 — Clone Repo di Laptop Baru
+Di laptop baru, kamu cukup **copas 1 blok ini** ke chat Antigravity / AI Agent — agen akan otomatis membaca repo ini beserta seluruh daftar GitHub & tools di [`TOOLS_AND_GITHUB_DEPS.md`](TOOLS_AND_GITHUB_DEPS.md) dan memasangnya:
+
+```text
+Saya baru migrasi ke laptop baru. Tolong clone dan baca penuh repo GitHub saya ini:
+https://github.com/Sorosjenaka/Video-Flow
+
+Ikuti panduan di `README.md` dan `TOOLS_AND_GITHUB_DEPS.md`:
+1. Jalankan `.\install_on_new_laptop.ps1 -InstallCoreTools` untuk memasang seluruh Skills, Rules, Subagents (`~/.gemini/config/` & `~/.claude/`), Python packages, Playwright Chromium, dan clone core GitHub tools (`Leonxlnx/earshot`, `JuneYaooo/rea-video`, `gnipbao/moodreel`, `Clipwing/skills`).
+2. Cek & install runtime yang belum ada (Python, FFmpeg, Node.js, uv, yt-dlp) secara CPU-safe di Windows.
+3. Siapkan template `.env.local` dari `pipeline-templates/.env.example` agar saya tinggal isi `GEMINI_API_KEY`.
+4. Jika saya minta "install Tier 3 juga", lanjutkan pasang Storytold Craft Suite, OpenDesign, `codebase-memory-mcp`, `agy-fast`, dan repo backup `Sorosjenaka/Motion-Skill` + `Sorosjenaka/Research-and-Story-Telling-`.
+5. Setelah beres, laporkan status semua tools dalam tabel singkat supaya saya bisa langsung pakai Prompt 1 dari `prompts/PROMPTS_ALL_IN_ONE_COPYPASTE.md`.
+```
+
+---
+
+## Atau Jalankan Manual via PowerShell (3 Menit!)
+
 ```powershell
 git clone https://github.com/Sorosjenaka/Video-Flow.git
 cd Video-Flow
-```
 
-### Langkah 2 — Jalankan Installer Otomatis (Skills + Rules + Subagents)
-```powershell
+# Opsi A: Pasang Skills + Rules + Subagents saja (cepat, 10 detik)
 powershell -ExecutionPolicy Bypass -File .\install_on_new_laptop.ps1
-```
-Skrip ini otomatis menyalin seluruh:
-- **Skills** (`b4pp-flow-stickman-studio`, `b4pp-thriller-doc-cinema-production`, `flow-stickman-qc`, `2d-longform-viral-camera-pacing-fx`) ke `~/.gemini/config/skills/` **dan** `~/.claude/skills/`
-- **Rules** (`google-flow-2k-mandatory.md`, `flow-still-parallel-qc.md`, `character-pose-variety.md`) ke `~/.gemini/config/rules/`
-- **Subagents** (`flow-pixel-review.md`, `flow-shot-brief.md`) ke `~/.gemini/config/agents/`
 
-### Langkah 3 — Siapkan API Key & Dependensi Python
-1. Salin `pipeline-templates/.env.example` menjadi `.env.local` di root workspace kamu, lalu isi `GEMINI_API_KEY` (atau beberapa key rotasi Google AI Studio). **Jangan pernah commit `.env.local` ke GitHub!**
-2. Install paket Python:
-   ```powershell
-   pip install -r .\pipeline-templates\requirements.txt
-   ```
-3. Pastikan `ffmpeg` & `ffprobe` ada di PATH, lalu buka `prompts/00_SETUP_NEW_LAPTOP.md` dan tempel ke Antigravity agar environment diverifikasi penuh.
+# Opsi B: Pasang Skills + Rules + Subagents + Core GitHub Tools (earshot, rea-video, moodreel, clipwing-skills) + Python deps
+powershell -ExecutionPolicy Bypass -File .\install_on_new_laptop.ps1 -InstallCoreTools
+```
+
+---
+
+## Daftar Lengkap Tools & Repo GitHub yang Dipakai
+
+Lihat katalog lengkap beserta URL GitHub terverifikasi, versi, lokasi folder, perintah install, dan template `mcp_config.json` di:
+- **[`TOOLS_AND_GITHUB_DEPS.md`](TOOLS_AND_GITHUB_DEPS.md)**
+
+Ringkasan cepat repo GitHub penting di dalamnya:
+- **Core Video/Audio**: `Leonxlnx/earshot`, `JuneYaooo/rea-video`, `gnipbao/moodreel`, `Clipwing/skills`, `yt-dlp/yt-dlp`
+- **Agent & MCP Speed**: `DeusData/codebase-memory-mcp`, `INK-Q/agy-fast`
+- **Storytold Craft Suite (Opsional)**: `storytold/effectcraft`, `storytold/filmcraft`, `storytold/soundcraft`, `storytold/vectorcraft`, `storytold/texturecraft`, `storytold/solidcraft`
+- **Design & Repo Pribadi Lain (Opsional)**: `nexu-io/open-design`, `artemnovitckii/claude-animation-skills`, `Sorosjenaka/Motion-Skill`, `Sorosjenaka/Research-and-Story-Telling-`
 
 ---
 
@@ -43,7 +62,7 @@ Cukup buka file yang dibutuhkan, ganti `[EP_ID]` dan `[TOPIK]`, lalu tempel ke c
 | Tahap | File Prompt | Kegunaan |
 |---|---|---|
 | **Semua Jadi 1** | [`prompts/PROMPTS_ALL_IN_ONE_COPYPASTE.md`](prompts/PROMPTS_ALL_IN_ONE_COPYPASTE.md) | Cheat-sheet lengkap Prompt 0 s.d. Prompt 4 dalam 1 file |
-| **Tahap 0** | [`prompts/00_SETUP_NEW_LAPTOP.md`](prompts/00_SETUP_NEW_LAPTOP.md) | Cek & lengkapi environment di laptop baru (cukup sekali) |
+| **Tahap 0** | [`prompts/00_SETUP_NEW_LAPTOP.md`](prompts/00_SETUP_NEW_LAPTOP.md) | Setup otomatis semua tools, repo GitHub & environment di laptop baru |
 | **Tahap 1** | [`prompts/01_RESEARCH_AND_SCRIPT_B4PP.md`](prompts/01_RESEARCH_AND_SCRIPT_B4PP.md) | Riset fakta + Naskah 5-Act (`56` shot) + 4 Shorts + `dialog.csv` + `prompts.json` + SEO Pack |
 | **Tahap 2** | [`prompts/02_GOOGLE_FLOW_2K_GENERATION_QC.md`](prompts/02_GOOGLE_FLOW_2K_GENERATION_QC.md) | Generate `56` plate Native `2K` (`2752×1536`) + Thumbnail di Google Flow + Parallel Pixel QC |
 | **Tahap 3** | [`prompts/03_PRODUCTION_16x9_AND_4SHORTS_V2.md`](prompts/03_PRODUCTION_16x9_AND_4SHORTS_V2.md) | Produksi Final `1× 16:9` (`CRF 22`, ZERO burned-in subs, 7 Editorial Captions, 5 Silence Drops, Post-AAC `TP <= -1.2 dBFS`) + `4× 9:16` Shorts V2 (`Anton+ArchivoBlack`, ZERO `PART X/4` badge, Obsidian End-Cards) + Zero-Defect QA |
@@ -55,8 +74,9 @@ Cukup buka file yang dibutuhkan, ganti `[EP_ID]` dan `[TOPIK]`, lalu tempel ke c
 
 ```text
 Video-Flow/
-├── README.md
-├── install_on_new_laptop.ps1        # Installer 1-klik ke ~/.gemini/config & ~/.claude
+├── README.md                        # Panduan + Super-Prompt 1-Copas laptop baru
+├── TOOLS_AND_GITHUB_DEPS.md         # Daftar lengkap semua GitHub repo, CLI, MCP & plugin
+├── install_on_new_laptop.ps1        # Installer 1-klik (Skills/Rules/Agents + opsi -InstallCoreTools)
 ├── prompts/                         # Semua prompt siap copas per tahap
 ├── skills/                          # Skill permanen (b4pp-flow-stickman-studio V4, dll.)
 ├── rules/                           # Aturan keras 2K Google Flow & Parallel QC
@@ -65,10 +85,3 @@ Video-Flow/
 ├── pipeline-templates/              # Skrip Python & Tone.js bebas-secret + font OFL + .env.example
 └── examples/                        # Blueprint & QA referensi dari EP01, EP02, dan EP03
 ```
-
----
-
-## Standar Kunci Kualitas V4 (Hasil Evaluasi EP01–EP03)
-- **Google Flow `2K` Wajib**: `2752×1536` (`2K Resolusi ditingkatkan`), dilarang keras `1K`, karakter **Zero-Skin-Tone Stickman** (kepala kapur putih, sleeveless vest, tepat 2 lengan stick hitam + sarung tangan putih).
-- **16:9 Main Master**: `CRF 22` (`~430–540 MB` tajam, tidak bengkak `800+ MB`), **ZERO burned-in subtitles**, hanya `6–8` Editorial Archival Captions tanpa kotak, cover thumbnail `attached_pic` (tanpa `-shortest`), Post-AAC `I ≈ -14.0 LUFS` & `TP <= -1.2 dBFS`.
-- **4× 9:16 Shorts / FB Pro Reels**: Tipografi `Anton + ArchivoBlack` ALL-CAPS kinetik, **TANPA badge `PART X/4`** (anti-spoiler), End-Card obsidian bersih (`WAIT FOR PART 2/3/4` / `FULL CASE COMPLETE` + YouTube play icon + `LINK IN BIO`, tanpa titik nyasar).
