@@ -82,8 +82,11 @@ Setiap prompt shot Google Flow WAJIB mengunci ciri berikut agar 0% *style drift*
 
 ### 2. Sound Design: Tone.js 4-Stem BGM + `earshot` Zero-Horn Foley + Post-AAC Limiter
 - **BGM (`Tone.js`)**: Render 4 stem neo-noir/dokumenter via Playwright headless (`file://`). **DILARANG `Tone.Freeverb`** (error `AudioWorklet` di `file://`); wajib pakai **`Tone.FeedbackDelay`** berantai!
-- **SFX & Room-Tone (`earshot`)**: Bangun `50+` WAV real foley & seamless room-tone beds lewat `earshot make --spec` + `--set film`. **ZERO suara klakson/mobil lewat acak!**
-- **5 Silence Drops**: Potong BGM + ambience ke `-inf` tepat di 5 timestamp terkunci.
+- **SFX & Room-Tone (`earshot`) — Shot-by-Shot Diegetic Foley Lock (Standar Baru EP04+!)**:
+  - Bangun `50+` WAV real foley & seamless room-tone beds lewat `earshot make --spec` + `--set film`. **ZERO suara klakson/mobil lewat acak!**
+  - **WAJIB nempel ke cerita, dialog, dan gambar shot per shot**: hujan = suara hujan nyata, kayu patah = *crack* kayu nyata, printer/ketikan/kertas/stempel/chip kasino/pintu/jam = bunyi asli bendanya tepat di timestamp aksi (bukan diganti `sub_impact` generik!). Bila narasi menyebut mesin/printer diam, audio foley-nya juga wajib hening kontras dengan saat mesin hidup kembali.
+- **5+ Momen Mendebarkan — Arsitektur `Build -> Dead-Silence Drop -> Reveal Hit`**:
+  - Setiap momen krusial/twist WAJIB didesain 3 lapis: **(1) Build naik** (`tension_riser` / `sub_swell` / heartbeat `1.5–3.5s`) -> **(2) Drop hening total (`0.60s–0.80s`)** BGM & ambien ke `-inf` -> **(3) Hit presisi pas reveal** (`sub_drop_deep` / `hit_revelation` + foley kausal sinkron *Snap Punch-In*).
 - **Post-AAC True Peak Lock (WAJIB!)**: AAC encoding dapat mendorong puncak transien WAV (`-2.38 dBFS`) naik menembus `0 dBFS`! Oleh karena itu saat mux AAC `192k / 48 kHz`, WAJIB pasang:
   ```text
   -af "highpass=f=38,lowpass=f=15500,alimiter=limit=0.72:attack=0.5:release=30:level=false"

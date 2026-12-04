@@ -23,7 +23,7 @@ Hasil Episode 4, 5, 6, dst. **WAJIB 100% IDENTIK SECARA VISUAL, TIPOGRAFI, AUDIO
 
 ---
 
-## B. 12 LARANGAN KERAS (MELANGGAR 1 SAJA = AUTO REJECT / WAJIB ULANG!)
+## B. 13 LARANGAN KERAS (MELANGGAR 1 SAJA = AUTO REJECT / WAJIB ULANG!)
 
 1. **DILARANG MENGARANG SKRIP RENDER SENDIRI DARI NOL.**
    - Dilarang membuat slideshow murahan pakai `ffmpeg -vf zoompan`, MoviePy, CapCut-style ASS/SRT filter, atau skrip dadakan sendiri!
@@ -60,6 +60,10 @@ Hasil Episode 4, 5, 6, dst. **WAJIB 100% IDENTIK SECARA VISUAL, TIPOGRAFI, AUDIO
     - Saat mux AAC `192k / 48kHz`, WAJIB pasang filter:
       `-af "highpass=f=38,lowpass=f=15500,alimiter=limit=0.72:attack=0.5:release=30:level=false"`
     - Wajib lolos `I = -14.0 ± 0.3 LUFS`, `TP <= -1.2 dBFS`, `black=0`, `freeze=0`, `AI-leaks=0`, `onset <= 0.15s`.
+13. **DILARANG MEMAKAI SFX GENERIK YANG TIDAK NEMPEL KE CERITA/GAMBAR & DILARANG MOMEN MENDEBARKAN TANPA ARSITEKTUR `BUILD -> DROP -> HIT` (STANDAR BARU EP04+!).**
+    - **Diegetic Shot-by-Shot Foley Lock**: Setiap elemen fisik yang terlihat di gambar atau disebut di dialog WAJIB dipasangkan dengan foley nyata `earshot` yang presisi di timestamp aksinya: hujan ya suara hujan, kayu patah ya *timber crack* beneran, printer dot-matrix ya suara printer mekanik (dan wajib SUNYI saat narasi menyebut printer mati!), ketikan keyboard, kertas/amplop, stempel, chip kasino, pintu mobil, jam dinding, dll. **DILARANG mengganti foley dunia nyata dengan `sub_impact`/`whoosh` generik saja!**
+    - **Tension Arc Wajib pada Momen Mendebarkan**: Setiap momen krusial/reveal WAJIB didesain berjenjang: **(1) Build naik** (`tension_riser` / `sub_swell` / detak jam/jantung `1.5–3.5s` sebelum twist) -> **(2) Drop hening total** (`0.60s–0.80s` BGM + ambien mati total `-inf`) -> **(3) Hit presisi pas reveal** (`sub_drop_deep` / `hit_revelation` + foley kausal utama sinkron *Snap Punch-In* kamera).
+    - **Audit Cross-Check**: Jika ada 1 saja cue SFX yang bunyinya tidak sesuai dengan adegan/dialog/gambar, atau momen mendebarkan terasa datar tanpa `Build -> Drop -> Hit` -> **WAJIB TEGUR & PERBAIKI!**
 
 ---
 
